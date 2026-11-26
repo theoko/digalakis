@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read the work, then ask · RA plan, BU Questrom</title>
+<meta name="description" content="Theo's own plan for becoming a research assistant in trustworthy AI at Boston University: three papers, three questions, one email.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f6f4ee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%2314161a'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-style='italic' font-size='18' fill='%23f6f4ee' text-anchor='middle'%3Er%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+html,body{background:#f6f4ee;color:#14161a}
+:root{--bg:#f6f4ee;--ink:#14161a;--muted:#585c63;--soft:#80838a;--line:rgba(20,22,26,.12);--card:#fbfaf6;--accent:#2b5a45;
+--serif:"Instrument Serif",Georgia,serif;--sans:Inter,system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box}
+html{overflow-x:clip;scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+::selection{background:rgba(43,90,69,.22)}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:999px;z-index:50}
+.label{font:500 11px/1.2 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+
+.bar{position:sticky;top:0;z-index:20;background:rgba(246,244,238,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+.bar.scrolled{border-color:var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.mark{font:400 22px/1 var(--serif);text-decoration:none;letter-spacing:-.01em}.mark i{color:var(--muted)}
+.bar nav{display:flex;gap:22px;align-items:center}
+.bar nav a{font:500 13px/1 var(--sans);text-decoration:none;color:var(--muted);position:relative}
+.bar nav a:not(.pill)::after{content:"";position:absolute;left:0;bottom:-4px;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.bar nav a:hover{color:var(--ink)}.bar nav a:hover::after{transform:scaleX(1)}
+.pill{display:inline-flex;align-items:center;gap:10px;font:500 14px/1 var(--sans);text-decoration:none;border-radius:999px;padding:12px 14px 12px 22px;transition:transform .2s var(--ease),background .2s}
+.pill:active{transform:scale(.97)}
+.bar nav .pill.solid,.pill.solid{background:var(--ink);color:var(--bg)}
+.pill.solid .arr{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--bg);color:var(--ink);transition:transform .25s var(--ease)}
+.pill.solid:hover .arr{transform:translateX(2px)}
+.bar .pill{padding:8px 8px 8px 16px}.bar .pill .arr{width:22px;height:22px}
+.pill.ghost{border:1px solid var(--line);padding:12px 22px}.pill.ghost:hover{background:var(--card)}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left}
+
+.hero{padding:clamp(72px,12vh,140px) 0 clamp(56px,9vh,96px);border-bottom:1px solid var(--line)}
+.hero .label{display:flex;align-items:center;gap:12px}.hero .label::before{content:"";width:32px;height:1px;background:currentColor}
+h1{font:400 clamp(56px,10.5vw,152px)/.92 var(--serif);letter-spacing:-.035em;margin:28px 0 0}
+h1 span{display:block;white-space:nowrap}h1 i{color:var(--muted)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:clamp(40px,5vw,80px);align-items:center}
+.stack{position:relative;display:block;height:430px;text-decoration:none;color:inherit}
+.card{position:absolute;left:0;right:0;display:block;padding:24px 26px 26px;border:1px solid var(--line);border-radius:24px;background:var(--card);box-shadow:0 1px 0 rgba(20,22,26,.04),0 30px 60px -30px rgba(20,22,26,.28);transition:transform .7s var(--ease)}
+.card .row{display:flex;justify-content:space-between;align-items:center}
+.card b{display:block;margin-top:14px;font:400 30px/1.05 var(--serif);letter-spacing:-.015em}
+.c1 .sub,.c2 .sub{visibility:hidden}
+.card .sub{display:block;margin-top:10px;font-size:14px;line-height:1.45;color:var(--muted)}
+.c1{top:0;transform:rotate(-3.5deg);z-index:1}.c2{top:96px;transform:translate(14px,0) rotate(2deg);z-index:2}.c3{top:192px;transform:rotate(-1deg);z-index:3}
+.stack:hover .c1{transform:translate(-8px,-14px) rotate(-6deg)}.stack:hover .c2{transform:translate(22px,-4px) rotate(3.5deg)}.stack:hover .c3{transform:translateY(6px) rotate(0)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.06;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='180' height='180' filter='url(%23n)'/></svg>")}
+.lede{max-width:34rem;margin:32px 0 0;font-size:clamp(17px,1.5vw,19px);color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.facts{display:flex;flex-wrap:wrap;margin-top:clamp(56px,9vh,88px);border-top:1px solid var(--line)}
+.facts div{flex:1 1 180px;padding:22px 24px 0 0}
+.facts b{display:block;font:400 clamp(40px,5vw,64px)/1 var(--serif);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.facts span{display:block;margin-top:8px;font-size:13px;color:var(--muted)}
+
+.grid{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start}
+.rail{position:sticky;top:96px;padding:48px 0}
+.rail ol{list-style:none;margin:20px 0 0;padding:0 0 0 18px;border-left:1px solid var(--line);position:relative}
+.rail .fill{position:absolute;left:-1px;top:0;width:1px;height:100%;background:var(--accent);transform:scaleY(0);transform-origin:top}
+.rail li:not(.fill){margin:0 0 14px}
+.rail a{display:flex;gap:10px;text-decoration:none;font-size:14px;color:var(--soft);transition:color .2s}
+.rail a span{font:500 11px/1.7 var(--mono)}
+.rail a.on{color:var(--ink)}.rail a.on span{color:var(--accent)}
+.clock{margin-top:36px;padding:18px 18px 16px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
+.clock b{display:block;font:400 48px/1 var(--serif);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.clock p{margin:8px 0 0;font-size:13px;line-height:1.45;color:var(--muted)}
+main section{padding:clamp(80px,12vh,136px) 0 0;scroll-margin-top:72px}
+main section:last-child{padding-bottom:clamp(80px,12vh,136px)}
+h2{font:400 clamp(40px,5.2vw,72px)/1 var(--serif);letter-spacing:-.03em;margin:16px 0 0}h2 i{color:var(--muted)}
+.intro{max-width:40rem;color:var(--muted);margin:20px 0 0}
+
+.who dl{margin:40px 0 0;border-top:1px solid var(--line)}
+.who dl div{display:grid;grid-template-columns:140px 1fr;gap:24px;padding:18px 0;border-bottom:1px solid var(--line)}
+.who dt{font:500 11px/1.9 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+.who dd{margin:0}
+.voice{margin:40px 0 0;padding:0 0 0 24px;border-left:2px solid var(--accent);font:400 clamp(24px,2.4vw,32px)/1.25 var(--serif);letter-spacing:-.01em}
+.voice p{margin:0}
+.voice cite{display:block;margin-top:14px;font:500 11px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--soft);font-style:normal}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+
+.paper{margin-top:32px;padding:clamp(24px,3vw,40px);border:1px solid var(--line);border-radius:28px;background:var(--card)}
+.paper header{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.idx{font:500 12px/1.6 var(--mono);letter-spacing:.14em;color:var(--accent)}
+.where{display:inline-block;padding:16px 0;margin:-16px 0;font:500 12px/1 var(--mono);color:var(--muted);text-decoration:none}
+.mark{padding:11px 0}.box p a{display:inline-block;padding:12px 0;margin:-12px 0}.where:hover{color:var(--ink)}
+.paper h3{font:400 clamp(26px,2.6vw,36px)/1.08 var(--serif);letter-spacing:-.02em;margin:20px 0 6px;max-width:30ch}
+.paper .who{margin:0;font-size:14px;color:var(--soft)}
+.paper dl{margin:24px 0 0}
+.paper dl div{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:14px 0;border-top:1px solid var(--line)}
+.paper dt{font-size:13px;font-weight:600}.paper dd{margin:0;color:var(--muted)}
+.paper blockquote{margin:24px 0 0;padding:20px 22px;border-radius:18px;background:var(--bg)}
+.paper blockquote p{margin:0;font:italic 400 20px/1.35 var(--serif)}
+.paper cite{display:block;margin-top:10px;font:500 10px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--soft);font-style:normal}
+.also{margin-top:40px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{display:inline-flex;align-items:center;min-height:34px;padding:4px 14px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--muted);background:var(--card)}
+
+.qs{list-style:none;margin:40px 0 0;padding:0}
+.qs li{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:32px 0;border-top:1px solid var(--line)}
+.qs .num{font:400 56px/.8 var(--serif);color:var(--accent)}
+.qs p{margin:10px 0 0;font:400 clamp(22px,2.1vw,28px)/1.3 var(--serif);letter-spacing:-.01em}
+.qs .label{margin:0;font:500 11px/1.2 var(--mono);letter-spacing:.2em}
+
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.box{padding:28px;border:1px solid var(--line);border-radius:28px;background:var(--card)}
+.box h3{font:400 28px/1.1 var(--serif);margin:12px 0 12px}
+.box p{margin:0 0 12px;color:var(--muted);font-size:15.5px}
+.box .label{margin:0;font-size:11px}
+.subject{display:block;margin:16px 0;padding:14px 16px;border-radius:12px;background:var(--ink);color:var(--bg);font:500 13.5px/1.4 var(--mono);overflow-wrap:anywhere}
+.box p.quote{font:italic 400 18px/1.4 var(--serif);color:var(--ink)}
+.form{margin-top:24px}
+.form ol{list-style:none;margin:20px 0 0;padding:0}
+.frow{display:grid;grid-template-columns:48px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}
+.box p.fq{margin:0;font-weight:500;color:var(--ink);font-size:16px}.box p.meta{margin:4px 0 0;font-size:13px;color:var(--soft)}
+
+.steps{list-style:none;margin:48px 0 0;padding:0 0 0 32px;position:relative}
+.steps::before{content:"";position:absolute;left:5px;top:8px;bottom:48px;width:1px;background:var(--line)}
+.step{position:relative;padding:0 0 40px}
+.step .dot{position:absolute;left:-32px;top:4px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:1.5px solid var(--accent)}
+.step[data-tag="done"] .dot,.step[data-tag="fixed"] .dot{background:var(--accent)}
+.when{display:flex;gap:12px;align-items:center;margin:0;font:500 12px/1 var(--mono);letter-spacing:.06em;color:var(--muted)}
+.tag{padding:5px 9px;border-radius:999px;border:1px solid var(--line);font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+.tag-done,.tag-fixed{background:var(--accent);border-color:var(--accent);color:#fff}
+.step h3{font:400 clamp(26px,2.6vw,34px)/1.1 var(--serif);letter-spacing:-.015em;margin:14px 0 8px}
+.step p:last-child{margin:0;color:var(--muted);max-width:38rem}
+
+.open{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.open li{padding:22px;border:1px dashed rgba(20,22,26,.24);border-radius:22px}
+.open b{display:block;font:400 24px/1.1 var(--serif)}.open span{display:block;margin-top:8px;font-size:14.5px;color:var(--muted)}
+
+footer{border-top:1px solid var(--line);padding:48px 0 max(48px,env(safe-area-inset-bottom))}
+footer p{margin:0 0 10px;font-size:13.5px;color:var(--muted);max-width:52rem}
+footer ul{margin:16px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px 20px;font:500 12px/1.6 var(--mono)}
+footer ul a{color:var(--muted)}
+
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .reveal.in{opacity:1;transform:none}
+.js .rise{opacity:0;transform:translateY(28px);filter:blur(8px);animation:rise .9s var(--ease) forwards}
+@keyframes rise{to{opacity:1;transform:none;filter:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal,.js .rise{opacity:1;transform:none;filter:none;animation:none;transition:none}}
+
+@media (max-width:1023px){.hero-grid{grid-template-columns:1fr}.stack{display:none}.grid{grid-template-columns:1fr}.rail{display:none}.bar nav a.hide-m{display:none}}
+@media (max-width:720px){
+ body{font-size:16px}.cols{grid-template-columns:1fr}
+ .who dl div,.paper dl div{grid-template-columns:1fr;gap:4px}
+ .qs li{grid-template-columns:44px 1fr}.qs .num{font-size:40px}
+ h1 span{white-space:normal}.cta .pill{width:100%;justify-content:space-between}
+ .facts div{flex-basis:50%}.bar nav a:not(.pill){display:none}
+ .bar .pill{padding:11px 10px 11px 18px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#who">Skip to content</a>
+<header class="bar" id="bar"><div class="wrap">
+  <a class="mark" href="#top">research <i>assistant</i></a>
+  <nav aria-label="Sections"><a class="hide-m" href="#work">The work</a><a class="hide-m" href="#ask">Questions</a><a href="#plan">The plan</a>
+  <a class="pill solid" href="#how">How to apply <span class="arr" aria-hidden="true">→</span></a></nav>
+</div><span class="progress" id="progress" aria-hidden="true"></span></header>
+
+<div class="wrap" id="top">
+<section class="hero" aria-labelledby="h1">
+<div class="hero-grid"><div>
+  <p class="label rise" style="animation-delay:.05s">Prep file · BU Questrom · Nov 26, 2026</p>
+  <h1 id="h1" class="rise" style="animation-delay:.15s"><span>Read the work.</span><span><i>Then</i> ask.</span></h1>
+  <p class="lede rise" style="animation-delay:.3s">My plan for becoming a research assistant to Prof. Vassilis Digalakis Jr, who studies trustworthy AI at Boston University. Three papers, three questions, one email.</p>
+  <div class="cta rise" style="animation-delay:.42s">
+    <a class="pill solid" href="#plan">See the plan <span class="arr" aria-hidden="true">→</span></a>
+    <a class="pill ghost" href="https://vvdigalakis.github.io/" rel="noopener">His homepage ↗</a>
+  </div>
+  </div>
+  <a class="stack rise" href="#work" aria-label="The three papers to read" style="animation-delay:.5s">
+    <span class="card c1"><span class="row"><span class="idx">01</span><span class="where">arXiv 2512.18390</span></span><b>The Challenger</b><span class="sub">When do new data sources justify switching models?</span></span><span class="card c2"><span class="row"><span class="idx">02</span><span class="where">arXiv 2403.19871</span></span><b>Stable retraining</b><span class="sub">Retraining without the model&#x27;s insights jumping around.</span></span><span class="card c3"><span class="row"><span class="idx">03</span><span class="where">arXiv 2512.23487</span></span><b>ML Compass</b><span class="sub">Capability, cost and compliance in model choice.</span></span>
+  </a>
+</div>
+  <div class="facts rise" style="animation-delay:.55s">
+    <div><b>3</b><span>papers to read in full</span></div>
+    <div><b>3</b><span>questions they leave open</span></div>
+    <div><b>8</b><span>questions on his RA form</span></div>
+    <div><b data-countdown>43</b><span>days to the PhD deadline, Jan 8</span></div>
+  </div>
+</section>
+</div>
+
+<div class="wrap grid">
+<aside class="rail" aria-label="Plan sections">
+  <p class="label">The route</p>
+  <ol><li class="fill" id="fill" aria-hidden="true"></li>
+  <li><a href="#who"><span>01</span>Who he is</a></li><li><a href="#work"><span>02</span>The work</a></li><li><a href="#ask"><span>03</span>What I&#x27;d ask</a></li><li><a href="#how"><span>04</span>How he takes RAs</a></li><li><a href="#plan"><span>05</span>The plan</a></li><li><a href="#open"><span>06</span>Still to decide</a></li>
+  </ol>
+  <div class="clock"><b data-countdown>43</b><p>days until the Questrom PhD deadline, Jan 8, 2027</p></div>
+</aside>
+
+<main>
+<section id="who" class="who" aria-labelledby="who-h">
+  <p class="label">01 — Who he is</p>
+  <h2 id="who-h">Trustworthy AI, <i>built and deployed.</i></h2>
+  <dl class="reveal">
+    <div><dt>Now</dt><dd>Assistant Professor of Operations &amp; Technology Management at BU Questrom since 2025, with an affiliate appointment in Systems Engineering.</dd></div>
+    <div><dt>Before</dt><dd>Assistant Professor at HEC Paris (2023–25). PhD in Operations Research from MIT (2018–23), advised by Dimitris Bertsimas. Diploma in Electrical and Computer Engineering from the Technical University of Crete. Research intern at Amazon Alexa.</dd></div>
+    <div><dt>Teaches</dt><dd>Data Ethics and Responsible AI at BU; earlier, Interpretability and Algorithmic Fairness at HEC Paris.</dd></div>
+    <div><dt>Awards</dt><dd>INFORMS Pierskalla Award and the Harold Kuhn Award.</dd></div>
+  </dl>
+  <blockquote class="voice reveal"><p>“I work on trustworthy AI: how to design AI systems that behave reliably, transparently, and appropriately for their context of use.”</p><cite>His homepage</cite></blockquote>
+  <div class="links"><a class="pill ghost" href="https://vvdigalakis.github.io/" rel="noopener">Homepage ↗</a><a class="pill ghost" href="https://www.bu.edu/questrom/profiles/vassilis-digalakis/" rel="noopener">Questrom profile ↗</a><a class="pill ghost" href="https://scholar.google.com/citations?user=6yf89q0AAAAJ" rel="noopener">Google Scholar ↗</a></div>
+</section>
+
+<section id="work" aria-labelledby="work-h">
+  <p class="label">02 — The work</p>
+  <h2 id="work-h">Three papers, <i>in this order.</i></h2>
+  <p class="intro">Read these in full before any email goes out. The quote under each card is the paper's own words.</p>
+  
+<article class="paper reveal">
+  <header><span class="idx">01</span><a class="where" href="https://arxiv.org/abs/2512.18390" rel="noopener">arXiv 2512.18390 · v2, July 2026 <span aria-hidden="true">↗</span></a></header>
+  <h3>The Challenger: When Do New Data Sources Justify Switching Machine Learning Models?</h3>
+  <p class="who">with Pérignon, Saurin and Sentenac (HEC Paris)</p>
+  <dl>
+    <div><dt>The question</dt><dd>A company has a model in production and a new data source arrives. The challenger can only learn from the small, growing set of data with the new features. Switch, discard, or keep collecting?</dd></div>
+    <div><dt>The answer</dt><dd>The timing follows the challenger&#x27;s learning curve. The case study is credit scoring on LendingClub data.</dd></div>
+    <div><dt>Where I come in</dt><dd>Close to a question I&#x27;m working on, but not the same one: whether to keep updating one model as outcomes arrive, or freeze it. His challenger has new features; mine is the same model, updated.</dd></div>
+  </dl>
+  <blockquote><p>“Future research could extend the framework to multiple competing challengers, retrained incumbents, or richer forms of distributional shift and model misspecification.”</p><cite>From the paper</cite></blockquote>
+</article>
+
+<article class="paper reveal">
+  <header><span class="idx">02</span><a class="where" href="https://arxiv.org/abs/2403.19871" rel="noopener">arXiv 2403.19871 <span aria-hidden="true">↗</span></a></header>
+  <h3>Towards Stable ML Model Retraining via Slowly Varying Sequences</h3>
+  <p class="who">with Bertsimas, Ma and Paschalidis</p>
+  <dl>
+    <div><dt>The question</dt><dd>Each time a model is retrained on a new batch, how do you pick a version that keeps the same structure (features, tree paths, SHAP values) at a small, controlled cost in accuracy?</dd></div>
+    <div><dt>The answer</dt><dd>A mixed-integer formulation over a pool of candidate models, with a Pareto trade-off between accuracy and stability. Case study: a hospital system in Connecticut.</dd></div>
+    <div><dt>Where I come in</dt><dd>It is about how to retrain without the model&#x27;s insights jumping around, not about when to retrain.</dd></div>
+  </dl>
+  <blockquote><p>“Depending on the underlying model type, our approach may have significant computational requirements: the bottleneck of our methodology is the formation of a sufficiently large pool of candidate models.”</p><cite>From the paper</cite></blockquote>
+</article>
+
+<article class="paper reveal">
+  <header><span class="idx">03</span><a class="where" href="https://arxiv.org/abs/2512.23487" rel="noopener">arXiv 2512.23487 <span aria-hidden="true">↗</span></a></header>
+  <h3>ML Compass: Navigating Capability, Cost, and Compliance Trade-offs in AI Model Deployment</h3>
+  <p class="who">with Krishnan, Martín Fernández and Orfanoudaki</p>
+  <dl>
+    <div><dt>The question</dt><dd>How should an organization pick among AI models when usefulness, cost and compliance all matter?</dd></div>
+    <div><dt>The answer</dt><dd>Model choice becomes an optimization over a capability–cost frontier, tested on PRISM (conversation) and HealthBench (healthcare).</dd></div>
+    <div><dt>Where I come in</dt><dd>At Dell I worked on a Llama fine-tune and on a RAG pipeline for PowerStore support. The paper&#x27;s candidates are existing models; it never mentions fine-tuning or retrieval.</dd></div>
+  </dl>
+  <blockquote><p>“Widely used capability leaderboards do not translate directly into deployment decisions, creating a capability–deployment gap; to bridge it, we adopt a systems-level view of model selection and deployment, in which model choice is tied to application outcomes, operating constraints, and a feasible capability–cost frontier.”</p><cite>From the paper</cite></blockquote>
+</article>
+  <div class="also reveal"><p class="label">Know these by name too</p><div class="chips">
+    <span class="chip">Slowly Varying Regression under Sparsity (Operations Research, 2024)</span><span class="chip">Improving Stability in Decision Tree Models</span><span class="chip">Decarbonizing OCP (M&amp;SOM, 2024)</span><span class="chip">Where to locate COVID-19 mass vaccination facilities? (Kuhn Award)</span><span class="chip">Interpretable Time Series Autoregression for Periodicity Quantification</span>
+  </div></div>
+</section>
+
+<section id="ask" aria-labelledby="ask-h">
+  <p class="label">03 — What I'd ask</p>
+  <h2 id="ask-h">Questions the papers <i>leave open.</i></h2>
+  <p class="intro">Each one starts where the paper stops.</p>
+  <ol class="qs"><li class="reveal"><span class="num">1</span><div><p class="label">The Challenger</p><p>Your future-research section mentions retrained incumbents. In a project I&#x27;m running, the question is whether to keep updating an LLM forecaster as outcomes arrive or to freeze it. Would the learning-curve framework carry over when the challenger is the same model, updated, rather than one with new features?</p></div></li><li class="reveal"><span class="num">2</span><div><p class="label">Stable retraining</p><p>Your limitations section says building the pool of candidate models is the bottleneck, and the hospital case trains 25 XGBoost candidates per batch. For an LLM fine-tune, where each candidate is an hours-long training run, how would you adapt the method?</p></div></li><li class="reveal"><span class="num">3</span><div><p class="label">ML Compass</p><p>The candidates in ML Compass are existing models. At Dell I worked on a fine-tune and on a retrieval pipeline, which are ways of adapting a model rather than picking one. Does that fit on the same capability–cost frontier, or is it a different problem?</p></div></li></ol>
+</section>
+
+<section id="how" aria-labelledby="how-h">
+  <p class="label">04 — How he takes RAs</p>
+  <h2 id="how-h">One email, <i>one form.</i></h2>
+  <p class="intro">From the "For students" section of his homepage. The UROP route listed there is for BU students only.</p>
+  <div class="cols">
+    <div class="box reveal"><p class="label">Research assistant</p><h3>The email</h3>
+      <p class="quote">“Please send me an email with the subject line “RA Application – [Your Name]” including a brief note about yourself, your availability, and your CV.”</p>
+      <span class="subject">RA Application – Theo Konstantopoulos</span>
+      <p>Then the Google form linked from his homepage, the same day.</p></div>
+    <div class="box reveal"><p class="label">PhD route</p><h3>The Questrom PhD</h3>
+      <p class="quote">“If you are interested in pursuing a PhD under my supervision, please apply to the BU Questrom PhD Program, Operations &amp; Technology Management track, and mention my name in your application.”</p>
+      <p><a href="https://www.bu.edu/questrom/phd-program/" rel="noopener">bu.edu/questrom/phd-program ↗</a></p>
+      <p>All applications must be submitted and received by the Questrom School of Business by January 8. Three letters of recommendation are required for PhD applications.</p>
+      <p>A GMAT or GRE score is a required component of the PhD application process at Questrom. Waivers are not available, and an exam score must be uploaded at the time of application.</p>
+      <p>Funding includes a graduate assistantship ($49,650 for 2026-2027).</p></div>
+  </div>
+  <div class="box form reveal"><p class="label">His form · “Work with me!”</p><h3>The eight questions it asks</h3>
+    <ol><li class="frow"><span class="idx">01</span><div><p class="fq">What is your name?</p><p class="meta">Short answer · required</p></div></li>
+<li class="frow"><span class="idx">02</span><div><p class="fq">What is your academic background (major/field of study)?</p><p class="meta">Short answer · required</p></div></li>
+<li class="frow"><span class="idx">03</span><div><p class="fq">Please list your academic affiliations and corresponding degrees earned (or working towards).</p><p class="meta">Paragraph · required</p></div></li>
+<li class="frow"><span class="idx">04</span><div><p class="fq">What is your current status? (E.g., are you working towards a degree in college? Are you graduated and working in the industry?)</p><p class="meta">Paragraph · required</p></div></li>
+<li class="frow"><span class="idx">05</span><div><p class="fq">What is your timeline for the project?</p><p class="meta">Pick one · required</p><div class=chips><span class="chip">3-4 months (semester-long project)</span><span class="chip">5-6 months (semester-long + summer/winter break)</span><span class="chip">7+ months (year-long project)</span></div></div></li>
+<li class="frow"><span class="idx">06</span><div><p class="fq">What do you hope to gain from this experience? (E.g., part of your curriculum requirements, research experience to prepare for PhD applications, improve your analytical/coding skills)</p><p class="meta">Paragraph · required</p></div></li>
+<li class="frow"><span class="idx">07</span><div><p class="fq">What type of project are you interested in?</p><p class="meta">Pick any · required</p><div class=chips><span class="chip">Trustworthy AI and ML methods</span><span class="chip">Trustworthy AI and ML applications (especially healthcare)</span><span class="chip">AI and ML model governance and deployment</span><span class="chip">Understanding large language models</span></div></div></li>
+<li class="frow"><span class="idx">08</span><div><p class="fq">Why are you interested in this area? Do you have any related experience?</p><p class="meta">Paragraph · required</p></div></li></ol></div>
+</section>
+
+<section id="plan" aria-labelledby="plan-h">
+  <p class="label">05 — The plan</p>
+  <h2 id="plan-h">Six steps, <i>one fixed date.</i></h2>
+  <p class="intro">Dates marked proposed are mine to move. Jan 8 is BU's and doesn't move.</p>
+  <ol class="steps"><li class="step reveal" data-tag="proposed"><span class="dot" aria-hidden="true"></span><p class="when"><span>Nov 27 – 29</span><span class="tag tag-proposed">proposed</span></p><h3>Read the three papers in full</h3><p>Write down what each one asks, what it answers and where it stops, then check the three questions above against that reading.</p></li>
+<li class="step reveal" data-tag="proposed"><span class="dot" aria-hidden="true"></span><p class="when"><span>Nov 30 – Dec 4</span><span class="tag tag-proposed">proposed</span></p><h3>Get introduced by a mutual friend</h3><p>A two-line note the friend can forward: who I am, the one paper I&#x27;d like to ask him about, and that I&#x27;m asking about research-assistant work.</p></li>
+<li class="step reveal" data-tag="proposed"><span class="dot" aria-hidden="true"></span><p class="when"><span>Within 2 days of the intro</span><span class="tag tag-proposed">proposed</span></p><h3>Send the RA email and the form</h3><p>Subject line exactly as he asks. A brief note, my availability and my CV, then the eight-question form the same day.</p></li>
+<li class="step reveal" data-tag="proposed"><span class="dot" aria-hidden="true"></span><p class="when"><span>First meeting</span><span class="tag tag-proposed">proposed</span></p><h3>Ask the three questions</h3><p>Then ask which project on his agenda needs help now, and what a good first month looks like.</p></li>
+<li class="step reveal" data-tag="proposed"><span class="dot" aria-hidden="true"></span><p class="when"><span>By Dec 15</span><span class="tag tag-proposed">proposed</span></p><h3>Decide on the PhD route</h3><p>If yes: the Questrom PhD, Operations &amp; Technology Management track, his name in the application, a GRE or GMAT score and three letters.</p></li>
+<li class="step reveal" data-tag="fixed"><span class="dot" aria-hidden="true"></span><p class="when"><span>Jan 8, 2027</span><span class="tag tag-fixed">fixed</span></p><h3>Questrom PhD deadline</h3><p>Everything, letters and scores included, must arrive by this date. No late applications.</p></li></ol>
+</section>
+
+<section id="open" aria-labelledby="open-h">
+  <p class="label">06 — Still to decide</p>
+  <h2 id="open-h">What I haven't <i>settled yet.</i></h2>
+  <ul class="open"><li class="reveal"><b>Timeline</b><span>Which of the form&#x27;s three options: 3–4, 5–6 or 7+ months.</span></li><li class="reveal"><b>Project type</b><span>Which of the form&#x27;s areas to tick. Closest to my work: model governance and deployment, and understanding large language models.</span></li><li class="reveal"><b>Hours</b><span>How many hours a week, and from when.</span></li><li class="reveal"><b>CV</b><span>Which version to attach, checked line by line before it goes.</span></li><li class="reveal"><b>The pitch</b><span>One paragraph on the project I&#x27;d bring, written after the intro, not before.</span></li></ul>
+</section>
+</main>
+</div>
+
+<footer><div class="wrap">
+  <p>Theo's own prep page. It is not affiliated with Boston University or with Prof. Digalakis, and he has not reviewed it.</p>
+  <p>Quotes are copied from the sources below, as fetched on Nov 26, 2026. The paper summaries are prep notes, not the authors' words.</p>
+  <ul><li><a href="https://vvdigalakis.github.io/" rel="noopener">His homepage</a></li><li><a href="https://arxiv.org/abs/2512.18390" rel="noopener">The Challenger</a></li><li><a href="https://arxiv.org/abs/2403.19871" rel="noopener">Stable retraining</a></li><li><a href="https://arxiv.org/abs/2512.23487" rel="noopener">ML Compass</a></li><li><a href="https://www.bu.edu/questrom/phd-program/admissions/" rel="noopener">Questrom PhD admissions</a></li><li><a href="https://www.bu.edu/questrom/phd-program/fellowships/" rel="noopener">Questrom PhD funding</a></li></ul>
+</div></footer>
+
+<script>
+(()=>{
+  const d=document.documentElement; d.classList.add('js');
+  const deadline=new Date(2027,0,8), now=new Date(); now.setHours(0,0,0,0);
+  const days=Math.max(0,Math.round((deadline-now)/864e5));
+  document.querySelectorAll('[data-countdown]').forEach(n=>n.textContent=days);
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const els=[...document.querySelectorAll('.reveal')];
+  if(reduce||!('IntersectionObserver' in window)){els.forEach(n=>n.classList.add('in'))}
+  else{const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});els.forEach(n=>io.observe(n));
+    setTimeout(()=>els.forEach(n=>{if(n.getBoundingClientRect().top<innerHeight)n.classList.add('in')}),1200)}
+  const bar=document.getElementById('bar'),prog=document.getElementById('progress'),fill=document.getElementById('fill');
+  const links=[...document.querySelectorAll('.rail a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+  let tick=false;
+  const onScroll=()=>{tick=false;const y=scrollY,h=d.scrollHeight-innerHeight;
+    bar.classList.toggle('scrolled',y>8);prog.style.transform=`scaleX(${h>0?y/h:0})`;
+    let on=0;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<innerHeight*.4)on=i});
+    links.forEach((a,i)=>a.classList.toggle('on',i===on));
+    const first=secs[0].offsetTop,last=secs[secs.length-1].offsetTop+secs[secs.length-1].offsetHeight-innerHeight;
+    fill.style.transform=`scaleY(${Math.min(1,Math.max(0,(y-first+innerHeight*.4)/(last-first+innerHeight*.4)))})`};
+  addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
+})();
+</script>
+</body>
+</html>
