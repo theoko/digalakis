@@ -1,0 +1,105 @@
+[
+ {
+  "title": "Who he is",
+  "file": "lesson-1-who-he-is.mp4",
+  "poster": "lesson-1-who-he-is.jpg",
+  "dur": 77.0,
+  "transcript": [
+   "Lesson 1: who he is. By the end, you'll know where he works, where he trained, and what he studies.",
+   "He's an Assistant Professor of Operations and Technology Management at Boston University's Questrom School since 2025, with an affiliate appointment in Systems Engineering.",
+   "Before that, he was an Assistant Professor at HEC Paris. His PhD in Operations Research is from MIT, and his diploma in Electrical and Computer Engineering is from the Technical University of Crete.",
+   "He teaches Data Ethics and Responsible AI at Boston University.",
+   "And he has received the INFORMS Pierskalla Award and the Harold Kuhn Award.",
+   "His homepage sums up the research in one sentence.",
+   "“I work on trustworthy AI: how to design AI systems that behave reliably, transparently, and appropriately for their context of use.”",
+   "To recap: BU Questrom since 2025; before that, MIT and HEC Paris; and one research focus, trustworthy AI.",
+   "Next: Lesson 2, The work.",
+   "Theo's own prep page. It is not affiliated with Boston University or with Prof. Digalakis, and he has not reviewed it."
+  ]
+ },
+ {
+  "title": "The work",
+  "file": "lesson-2-the-work.mp4",
+  "poster": "lesson-2-the-work.jpg",
+  "dur": 122.0,
+  "transcript": [
+   "Lesson 2: the work. Three papers, in this order. Read them in full before any email goes out.",
+   "First, The Challenger. A company has a model in production, and a new data source arrives. Switch, discard, or keep collecting?",
+   "The answer: the timing follows the challenger's learning curve. The case study is credit scoring on LendingClub data.",
+   "In Theo's view, it's close to a question he's working on, but not the same one. Whether to keep updating one model as outcomes arrive, or freeze it.",
+   "Second, stable retraining. Each time a model is retrained on a new batch, how do you keep the same structure, while giving up only a small, controlled amount of accuracy?",
+   "The answer is a mixed-integer formulation over a pool of candidate models, with a Pareto trade-off between accuracy and stability. The case study is a hospital system in Connecticut.",
+   "In Theo's view, it is about how to retrain without the model's insights jumping around, not about when to retrain.",
+   "Third, ML Compass. How should an organization pick among AI models when usefulness, cost and compliance all matter?",
+   "Model choice becomes an optimization over a capability–cost frontier, tested on PRISM and HealthBench.",
+   "Theo's angle: he worked at Dell on a Llama fine-tune and on a RAG pipeline for PowerStore support. The paper's candidates are existing models; it never mentions fine-tuning or retrieval.",
+   "Five more of his papers to know by name are listed here, and on the page.",
+   "To recap: The Challenger, stable retraining, and ML Compass, in that order.",
+   "Next: Lesson 3, What I'd ask.",
+   "Theo's own prep page. It is not affiliated with Boston University or with Prof. Digalakis, and he has not reviewed it."
+  ]
+ },
+ {
+  "title": "What I'd ask",
+  "file": "lesson-3-what-i-d-ask.mp4",
+  "poster": "lesson-3-what-i-d-ask.jpg",
+  "dur": 92.2,
+  "transcript": [
+   "Lesson 3: questions the papers leave open. Each one starts where the paper stops.",
+   "Question 1, on The Challenger.",
+   "Your future-research section mentions retrained incumbents.",
+   "In a project I'm running, the question is whether to keep updating an LLM forecaster as outcomes arrive or to freeze it.",
+   "Would the learning-curve framework carry over when the challenger is the same model, updated, rather than one with new features?",
+   "Question 2, about stable retraining.",
+   "Your limitations section says building the pool of candidate models is the bottleneck, and the hospital case trains 25 XGBoost candidates per batch.",
+   "For an LLM fine-tune, where each candidate is an hours-long training run, how would you adapt the method?",
+   "Question 3, on ML Compass.",
+   "The candidates in ML Compass are existing models.",
+   "At Dell I worked on a fine-tune and on a retrieval pipeline, which are ways of adapting a model rather than picking one.",
+   "Does that fit on the same capability–cost frontier, or is it a different problem?",
+   "To recap: three questions, each starting where its paper stops.",
+   "Next: Lesson 4, How he takes RAs.",
+   "Theo's own prep page. It is not affiliated with Boston University or with Prof. Digalakis, and he has not reviewed it."
+  ]
+ },
+ {
+  "title": "How he takes RAs",
+  "file": "lesson-4-how-he-takes-ras.mp4",
+  "poster": "lesson-4-how-he-takes-ras.jpg",
+  "dur": 100.9,
+  "transcript": [
+   "Lesson 4: how he takes research assistants. One email, one form. This comes from the For students section of his homepage.",
+   "For a research-assistant role, he asks for an email with the subject line RA Application, then your name, with a brief note about yourself, your availability, and your CV.",
+   "Then, the same day, the Google form linked from his homepage. It asks 8 questions.",
+   "Six are written answers: your name, your background, your affiliations and degrees, your current status, what you hope to gain, and why this area.",
+   "One asks your timeline: 3–4, 5–6, or 7+ months.",
+   "And one asks which type of project interests you. You can pick any of the four.",
+   "For a PhD under his supervision, apply to the Questrom PhD Program, Operations and Technology Management track, and mention his name.",
+   "Applications must be received by January 8, and three letters of recommendation are required.",
+   "A GMAT or GRE score must be uploaded with the application. Waivers are not available.",
+   "Funding includes a graduate assistantship: $49,650 for 2026-2027.",
+   "To recap: one email, one form the same day, and for the PhD route, January 8.",
+   "Next: Lesson 5, The plan.",
+   "Theo's own prep page. It is not affiliated with Boston University or with Prof. Digalakis, and he has not reviewed it."
+  ]
+ },
+ {
+  "title": "The plan",
+  "file": "lesson-5-the-plan.mp4",
+  "poster": "lesson-5-the-plan.jpg",
+  "dur": 75.4,
+  "transcript": [
+   "Lesson 5: the plan. Six steps, one fixed date. The proposed dates are Theo's to move. January 8 is Boston University's, and it doesn't move.",
+   "Step 1: read the three papers in full, then check the three questions against that reading.",
+   "Step 2: get introduced by a mutual friend, with a two-line note the friend can forward.",
+   "Step 3: send the RA email, then the form.",
+   "Step 4, at a first meeting: ask the three questions, then ask which project on his agenda needs help now.",
+   "Step 5: decide on the PhD route.",
+   "Step 6, the one fixed date: the Questrom PhD deadline, January 8, 2027. Everything, letters and scores included, must arrive by then.",
+   "To recap: read, get introduced, send the email, then the form, ask, decide, and arrive by January 8.",
+   "What is still open, like the timeline, the hours and the CV, is listed at the end of the page.",
+   "That's the end of the course.",
+   "Theo's own prep page. It is not affiliated with Boston University or with Prof. Digalakis, and he has not reviewed it."
+  ]
+ }
+]

@@ -137,6 +137,16 @@ h2{font:400 clamp(40px,5.2vw,72px)/1 var(--serif);letter-spacing:-.03em;margin:1
 .open li{padding:22px;border:1px dashed rgba(20,22,26,.24);border-radius:22px}
 .open b{display:block;font:400 24px/1.1 var(--serif)}.open span{display:block;margin-top:8px;font-size:14.5px;color:var(--muted)}
 
+.course{padding:clamp(56px,9vh,104px) 0;border-bottom:1px solid var(--line)}
+.player{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1fr);gap:24px;margin-top:40px;align-items:start}
+.player video{display:block;width:100%;aspect-ratio:16/9;border-radius:18px;border:1px solid var(--line);background:var(--bg)}
+.lessons{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.lessons a{display:grid;grid-template-columns:36px 1fr auto;gap:10px;align-items:baseline;padding:16px 4px;min-height:44px;box-sizing:border-box;border-bottom:1px solid var(--line);text-decoration:none;color:var(--muted)}
+.lessons span,.lessons em{font:500 12px/1 var(--mono);font-style:normal;letter-spacing:.06em}
+.lessons b{font:400 22px/1.1 var(--serif);font-weight:400}
+.lessons a:hover{color:var(--ink)}.lessons a[aria-current]{color:var(--ink)}.lessons a[aria-current] span{color:var(--accent)}
+.transcript{margin-top:28px;max-width:52rem}.transcript summary{cursor:pointer;font:500 14px/1 var(--sans);padding:12px 0}
+.transcript h3{font:400 24px/1.2 var(--serif);margin:24px 0 8px}.transcript p{margin:0 0 6px;color:var(--muted);font-size:15.5px}
 footer{border-top:1px solid var(--line);padding:48px 0 max(48px,env(safe-area-inset-bottom))}
 footer p{margin:0 0 10px;font-size:13.5px;color:var(--muted);max-width:52rem}
 footer ul{margin:16px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px 20px;font:500 12px/1.6 var(--mono)}
@@ -148,7 +158,7 @@ footer ul a{color:var(--muted)}
 @keyframes rise{to{opacity:1;transform:none;filter:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal,.js .rise{opacity:1;transform:none;filter:none;animation:none;transition:none}}
 
-@media (max-width:1023px){.hero-grid{grid-template-columns:1fr}.stack{display:none}.grid{grid-template-columns:1fr}.rail{display:none}.bar nav a.hide-m{display:none}}
+@media (max-width:1023px){.player{grid-template-columns:1fr}.hero-grid{grid-template-columns:1fr}.stack{display:none}.grid{grid-template-columns:1fr}.rail{display:none}.bar nav a.hide-m{display:none}}
 @media (max-width:720px){
  body{font-size:16px}.cols{grid-template-columns:1fr}
  .who dl div,.paper dl div{grid-template-columns:1fr;gap:4px}
@@ -156,6 +166,7 @@ footer ul a{color:var(--muted)}
  h1 span{white-space:normal}.cta .pill{width:100%;justify-content:space-between}
  .facts div{flex-basis:50%}.bar nav a:not(.pill){display:none}
  .bar .pill{padding:11px 10px 11px 18px}
+ .player{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -176,6 +187,7 @@ footer ul a{color:var(--muted)}
   <div class="cta rise" style="animation-delay:.42s">
     <a class="pill solid" href="#plan">See the plan <span class="arr" aria-hidden="true">→</span></a>
     <a class="pill ghost" href="https://vvdigalakis.github.io/" rel="noopener">His homepage ↗</a>
+    <a class="pill ghost" href="#course">Watch the 5 lessons ▸</a>
   </div>
   </div>
   <a class="stack rise" href="#work" aria-label="The three papers to read" style="animation-delay:.5s">
@@ -190,6 +202,17 @@ footer ul a{color:var(--muted)}
   </div>
 </section>
 </div>
+
+<section class="course" id="course" aria-labelledby="course-h"><div class="wrap">
+  <p class="label">The short course · 5 lessons · 8 min</p>
+  <h2 id="course-h">Watch it <i>first.</i></h2>
+  <p class="intro">The plan as five short lessons, made from the page's own text. Captions are in the picture; the voice is synthetic.</p>
+  <div class="player reveal">
+    <video id="cv" controls preload="none" playsinline poster="videos/lesson-1-who-he-is.jpg" src="videos/lesson-1-who-he-is.mp4" aria-label="Lesson video"></video>
+    <ol class="lessons" aria-label="Lessons"><li><a href="videos/lesson-1-who-he-is.mp4" data-poster="videos/lesson-1-who-he-is.jpg" aria-current="true"><span>01</span><b>Who he is</b><em>1:17</em></a></li><li><a href="videos/lesson-2-the-work.mp4" data-poster="videos/lesson-2-the-work.jpg"><span>02</span><b>The work</b><em>2:02</em></a></li><li><a href="videos/lesson-3-what-i-d-ask.mp4" data-poster="videos/lesson-3-what-i-d-ask.jpg"><span>03</span><b>What I&#x27;d ask</b><em>1:32</em></a></li><li><a href="videos/lesson-4-how-he-takes-ras.mp4" data-poster="videos/lesson-4-how-he-takes-ras.jpg"><span>04</span><b>How he takes RAs</b><em>1:40</em></a></li><li><a href="videos/lesson-5-the-plan.mp4" data-poster="videos/lesson-5-the-plan.jpg"><span>05</span><b>The plan</b><em>1:15</em></a></li></ol>
+  </div>
+  <details class="transcript"><summary>Read the transcripts</summary><h3>01 · Who he is</h3><p>Lesson 1: who he is. By the end, you&#x27;ll know where he works, where he trained, and what he studies.</p><p>He&#x27;s an Assistant Professor of Operations and Technology Management at Boston University&#x27;s Questrom School since 2025, with an affiliate appointment in Systems Engineering.</p><p>Before that, he was an Assistant Professor at HEC Paris. His PhD in Operations Research is from MIT, and his diploma in Electrical and Computer Engineering is from the Technical University of Crete.</p><p>He teaches Data Ethics and Responsible AI at Boston University.</p><p>And he has received the INFORMS Pierskalla Award and the Harold Kuhn Award.</p><p>His homepage sums up the research in one sentence.</p><p>“I work on trustworthy AI: how to design AI systems that behave reliably, transparently, and appropriately for their context of use.”</p><p>To recap: BU Questrom since 2025; before that, MIT and HEC Paris; and one research focus, trustworthy AI.</p><p>Next: Lesson 2, The work.</p><p>Theo&#x27;s own prep page. It is not affiliated with Boston University or with Prof. Digalakis, and he has not reviewed it.</p><h3>02 · The work</h3><p>Lesson 2: the work. Three papers, in this order. Read them in full before any email goes out.</p><p>First, The Challenger. A company has a model in production, and a new data source arrives. Switch, discard, or keep collecting?</p><p>The answer: the timing follows the challenger&#x27;s learning curve. The case study is credit scoring on LendingClub data.</p><p>In Theo&#x27;s view, it&#x27;s close to a question he&#x27;s working on, but not the same one. Whether to keep updating one model as outcomes arrive, or freeze it.</p><p>Second, stable retraining. Each time a model is retrained on a new batch, how do you keep the same structure, while giving up only a small, controlled amount of accuracy?</p><p>The answer is a mixed-integer formulation over a pool of candidate models, with a Pareto trade-off between accuracy and stability. The case study is a hospital system in Connecticut.</p><p>In Theo&#x27;s view, it is about how to retrain without the model&#x27;s insights jumping around, not about when to retrain.</p><p>Third, ML Compass. How should an organization pick among AI models when usefulness, cost and compliance all matter?</p><p>Model choice becomes an optimization over a capability–cost frontier, tested on PRISM and HealthBench.</p><p>Theo&#x27;s angle: he worked at Dell on a Llama fine-tune and on a RAG pipeline for PowerStore support. The paper&#x27;s candidates are existing models; it never mentions fine-tuning or retrieval.</p><p>Five more of his papers to know by name are listed here, and on the page.</p><p>To recap: The Challenger, stable retraining, and ML Compass, in that order.</p><p>Next: Lesson 3, What I&#x27;d ask.</p><p>Theo&#x27;s own prep page. It is not affiliated with Boston University or with Prof. Digalakis, and he has not reviewed it.</p><h3>03 · What I&#x27;d ask</h3><p>Lesson 3: questions the papers leave open. Each one starts where the paper stops.</p><p>Question 1, on The Challenger.</p><p>Your future-research section mentions retrained incumbents.</p><p>In a project I&#x27;m running, the question is whether to keep updating an LLM forecaster as outcomes arrive or to freeze it.</p><p>Would the learning-curve framework carry over when the challenger is the same model, updated, rather than one with new features?</p><p>Question 2, about stable retraining.</p><p>Your limitations section says building the pool of candidate models is the bottleneck, and the hospital case trains 25 XGBoost candidates per batch.</p><p>For an LLM fine-tune, where each candidate is an hours-long training run, how would you adapt the method?</p><p>Question 3, on ML Compass.</p><p>The candidates in ML Compass are existing models.</p><p>At Dell I worked on a fine-tune and on a retrieval pipeline, which are ways of adapting a model rather than picking one.</p><p>Does that fit on the same capability–cost frontier, or is it a different problem?</p><p>To recap: three questions, each starting where its paper stops.</p><p>Next: Lesson 4, How he takes RAs.</p><p>Theo&#x27;s own prep page. It is not affiliated with Boston University or with Prof. Digalakis, and he has not reviewed it.</p><h3>04 · How he takes RAs</h3><p>Lesson 4: how he takes research assistants. One email, one form. This comes from the For students section of his homepage.</p><p>For a research-assistant role, he asks for an email with the subject line RA Application, then your name, with a brief note about yourself, your availability, and your CV.</p><p>Then, the same day, the Google form linked from his homepage. It asks 8 questions.</p><p>Six are written answers: your name, your background, your affiliations and degrees, your current status, what you hope to gain, and why this area.</p><p>One asks your timeline: 3–4, 5–6, or 7+ months.</p><p>And one asks which type of project interests you. You can pick any of the four.</p><p>For a PhD under his supervision, apply to the Questrom PhD Program, Operations and Technology Management track, and mention his name.</p><p>Applications must be received by January 8, and three letters of recommendation are required.</p><p>A GMAT or GRE score must be uploaded with the application. Waivers are not available.</p><p>Funding includes a graduate assistantship: $49,650 for 2026-2027.</p><p>To recap: one email, one form the same day, and for the PhD route, January 8.</p><p>Next: Lesson 5, The plan.</p><p>Theo&#x27;s own prep page. It is not affiliated with Boston University or with Prof. Digalakis, and he has not reviewed it.</p><h3>05 · The plan</h3><p>Lesson 5: the plan. Six steps, one fixed date. The proposed dates are Theo&#x27;s to move. January 8 is Boston University&#x27;s, and it doesn&#x27;t move.</p><p>Step 1: read the three papers in full, then check the three questions against that reading.</p><p>Step 2: get introduced by a mutual friend, with a two-line note the friend can forward.</p><p>Step 3: send the RA email, then the form.</p><p>Step 4, at a first meeting: ask the three questions, then ask which project on his agenda needs help now.</p><p>Step 5: decide on the PhD route.</p><p>Step 6, the one fixed date: the Questrom PhD deadline, January 8, 2027. Everything, letters and scores included, must arrive by then.</p><p>To recap: read, get introduced, send the email, then the form, ask, decide, and arrive by January 8.</p><p>What is still open, like the timeline, the hours and the CV, is listed at the end of the page.</p><p>That&#x27;s the end of the course.</p><p>Theo&#x27;s own prep page. It is not affiliated with Boston University or with Prof. Digalakis, and he has not reviewed it.</p></details>
+</div></section>
 
 <div class="wrap grid">
 <aside class="rail" aria-label="Plan sections">
@@ -320,6 +343,10 @@ footer ul a{color:var(--muted)}
 </div></footer>
 
 <script>
+(()=>{const v=document.getElementById("cv");if(!v)return;const L=[...document.querySelectorAll(".lessons a")];
+const go=(a,play)=>{L.forEach(x=>x.removeAttribute("aria-current"));a.setAttribute("aria-current","true");v.poster=a.dataset.poster;v.src=a.getAttribute("href");if(play)v.play().catch(()=>{});};
+L.forEach(a=>a.addEventListener("click",ev=>{ev.preventDefault();go(a,true);}));
+v.addEventListener("ended",()=>{const i=L.findIndex(x=>x.hasAttribute("aria-current"));if(i>-1&&i<L.length-1)go(L[i+1],true);});})();
 (()=>{
   const d=document.documentElement; d.classList.add('js');
   const deadline=new Date(2027,0,8), now=new Date(); now.setHours(0,0,0,0);

@@ -11,6 +11,8 @@ One static page, served by GitHub Pages at https://theoko.github.io/digalakis/. 
 
 ## NON-NEGOTIABLES
 
+- `videos/` is generated: rebuild lessons in `~/digalakis-course` (`sh build.sh`, then `python3 -I publish.py`), then rebuild the page. Never edit the mp4s or `course.json` by hand.
+
 - `index.html` is generated locally by a build script. Edit the script and rebuild; do not hand-edit `index.html`.
 - Quotes are cut from saved copies of their sources by that script. Do not retype them.
 - Keep the page noindex and keep the line saying it is not affiliated with BU or the professor. No photos, logos or contact details of the professor; link to his homepage.
