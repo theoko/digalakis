@@ -1,8 +1,12 @@
 ---
-version: 0.2.0
+version: 0.3.0
 ---
 
 # Changelog
+
+## 0.3.0 (2026-11-27)
+
+- "The papers, in depth": three more lessons, one per paper, made from each paper's own saved text and covering every numbered main-text section (`prep.py` fails if a section has no line anchored in it). Lesson 4 now names the form's timeline options, project types and answer types, and lesson 5 gives each step's proposed dates and walks "Still to decide"; lessons 1–3 are unchanged. Appendix sections, proofs and tables are not covered.
 
 ## 0.2.0 (2026-11-27)
 

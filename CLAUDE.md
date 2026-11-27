@@ -2,7 +2,7 @@
 project: digalakis
 type: static-site
 status: active
-version: 0.1.0
+version: 0.3.0
 ---
 
 # digalakis
@@ -11,7 +11,7 @@ One static page, served by GitHub Pages at https://theoko.github.io/digalakis/. 
 
 ## NON-NEGOTIABLES
 
-- `videos/` is generated: rebuild lessons in `~/digalakis-course` (`sh build.sh`, then `python3 -I publish.py`), then rebuild the page. Never edit the mp4s or `course.json` by hand.
+- `videos/` is generated: rebuild lessons in `~/digalakis-course` (`sh build.sh` for lessons L1–L5, `sh build.sh P1 P2 P3` for the paper lessons from `papers.json`, then `python3 -I publish.py`), then rebuild the page. Never edit the mp4s or `course.json` by hand.
 
 - `index.html` is generated locally by a build script. Edit the script and rebuild; do not hand-edit `index.html`.
 - Quotes are cut from saved copies of their sources by that script. Do not retype them.
